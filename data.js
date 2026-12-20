@@ -3030,4 +3030,17 @@ var directoryData = [
     address: "Laxmi plaza, second floor,shop no 3, sanala road, Morbi ",
     visitingCard: "https://drive.google.com/open?id=1XQE_FG_Vv04nLxzqYNIBEhUaTqQJdTQh"
   }
+  ,{
+    fullName: "Rohit Baldevbhai Sanghani",
+    whatsapp: "",
+    village: "Danavada",
+    taluka: "Muli",
+    bloodGroup: "B+",
+    businessName: "Radhe Krishna Decoration",
+    businessType: "Event and Decoration",
+    email: "",
+    website: "",
+    address: "",
+    visitingCard: ""
+  }
 ];
