@@ -3032,14 +3032,14 @@ var directoryData = [
   }
   ,{
     fullName: "Rohit Baldevbhai Sanghani",
-    whatsapp: "",
+    whatsapp: "7069210308",
     village: "Danavada",
     taluka: "Muli",
     bloodGroup: "B+",
     businessName: "Radhe Krishna Decoration",
     businessType: "Event and Decoration",
     email: "",
-    website: "",
+    website: "https://www.instagram.com/radhe_krishna_decoration/",
     address: "",
     visitingCard: ""
   }
